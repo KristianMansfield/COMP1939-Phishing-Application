@@ -1,0 +1,12 @@
+Create user table
+Create posts table
+
+Create database
+Fill database with dummy data
+
+Register user endpoint
+Login endpoint
+Create post endpoint
+View post endpoint
+
+View posts on home feed
